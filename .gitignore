@@ -1,0 +1,6 @@
+# Environment secrets — never commit
+.env
+.env.*
+backend/.env
+frontend/.env
+*.local
